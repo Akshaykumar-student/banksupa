@@ -1,0 +1,5 @@
+import qrcode
+import streamlit as st
+
+img = qrcode.make("Hello MetroCab 🚕")
+st.image(img)
